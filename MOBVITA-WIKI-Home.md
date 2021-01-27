@@ -1,7 +1,7 @@
 # MOBVITA WIKI Home
 
-## MOBVita SITE MAP
-- https://app.mindmup.com/map/_free/2021/01/ab1a20c05ff311eb81af89b8f7b262c4
+## MOBVita SITE MAP (history...)
+- https://app.mindmup.com/map/_free/2021/01/3305666060ae11eb92cb97fb4e8e5120
 
 ## Roadmap
 - https://github.com/UniversityOfHelsinkiCS/mobvita/projects/2
