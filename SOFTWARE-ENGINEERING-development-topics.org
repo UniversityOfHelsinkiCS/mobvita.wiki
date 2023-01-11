@@ -1,11 +1,11 @@
-*** Description / Aiheen kuvaus *
+** Description / Aiheen kuvaus *
 
 Our project offers:
 - FRONT-END challenges using REACT, 
 - GAME-based / AI-based platform for language learning
 
 
-Background: 
+** Background: 
 
 Revita is a system for language learning — for intermediate / advanced learners (not for beginners).
 It allows the user to practice with any text (e.g., any news story from today's newspaper, etc.).
@@ -16,7 +16,8 @@ Revita is intended to be used outside the class, for additional practice, at hom
 
 We now work with several pilot groups of teachers and students learning Finnish (foreign students, including at University of Helsinki).
 
-EXAMPLES of SPECIFIC tasks that we would like to work on in this SE Project (including, but not limited to):
+** EXAMPLES of SPECIFIC tasks
+Tasks we would like to work on in this SE Project (including, but not limited to):
 
 - create a **system of rewards**:
   - at each point the learners can engage in different kinds of activities / practice.
@@ -38,7 +39,7 @@ The SE Project group will concentrate on:
 - work on the front-end, using the APIs.
 
 
-*** Implementation environment / Toteutusympäristö *
+** Implementation environment / Toteutusympäristö *
 
 
 The environment was set up by the TOSKA Group, runs on servers in the Computer Science Department.
@@ -58,7 +59,7 @@ Various external components are used, including:
 - 3rd-party services running EXTERNALLY, e.g.,
   - speech generation (RUS) from Yandex, many dictionaries (from Sanakirja / Kielikone), etc.
 
-*** Special requests / Erityisvaatimukset
+** Special requests / Erityisvaatimukset
 
 The project is especially suitable for people who are interested in 
 - *AI-based games* / gamification in learning,
@@ -70,8 +71,7 @@ We follow the **FLOW** Theory of learning — a leading theory in education toda
 
 i.e.: the user should never feel lost or helpless, not knowing what she is doing, or why she is doing it, is not "floundering", not lost at sea, etc.
 
-
-*** Additional info / Lisätietoja
+** Additional info / Lisätietoja
 
 - The prototype system is running.
 - You can check the PRODUCTION system at:  revita.cs.helsinki.fi
