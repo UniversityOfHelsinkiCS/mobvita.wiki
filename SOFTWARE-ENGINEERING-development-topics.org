@@ -16,17 +16,29 @@ Revita is intended to be used outside the class, for additional practice, at hom
 
 We now work with several pilot groups of teachers and students learning Finnish (foreign students, including at University of Helsinki).
 
-** EXAMPLES of SPECIFIC tasks
+** EXAMPLES of specific tasks
 Tasks we would like to work on in this SE Project (including, but not limited to):
 
-- create a **system of rewards**:
+- Improve *system of rewards*:
   - at each point the learners can engage in different kinds of activities / practice.
   - we want to show to the users that they are making progress, collecting points, awards, etc. from these activities.
+  - FLOW theory
 
-- create / improve **recommendations / suggestions**:
+- Improve *recommendations / suggestions*:
   - at various times, we want to suggest to the user what activities are available waiting for them, which activities will bring them the most benefits / rewards.
+  - FLOW theory
 
-- add some new features: examples of desired features — new types of exercises:
+- Improve *HELP*
+  - At present: help information is scattered in many places:
+    - in-app
+    - drupal: University web pages
+    - google: Slide stacks, intro videos
+    - vimeo: intro videos
+  - Ideas:
+    - (?) icons *everywhere*
+    - ...
+
+- Adding new gamification features: examples of desired features — new types of exercises:
   - *scrambled words* in a sentence — user should unscramble them / reorder the words so the sentence makes sense.
   - *Finnish pronunciation* — the system has a model that evaluates the quality of pronunciation, the system should give the user feedback about the quality.
 
