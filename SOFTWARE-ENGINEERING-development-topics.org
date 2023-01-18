@@ -16,29 +16,43 @@ Revita is intended to be used outside the class, for additional practice, at hom
 
 We now work with several pilot groups of teachers and students learning Finnish (foreign students, including at University of Helsinki).
 
-** EXAMPLES of specific tasks
+** POTENTIAL Specific Tasks
 Tasks we would like to work on in this SE Project (including, but not limited to):
 
-- Improve *system of rewards*:
+1. Improve *system of rewards*:
   - at each point the learners can engage in different kinds of activities / practice.
-  - we want to show to the users that they are making progress, collecting points, awards, etc. from these activities.
-  - FLOW theory
+  - we want to show to the users that they are making progress from these activities:
+    - collecting points, ELO scores, 
+    - awards / medals / achievements
+  - Follow The FLOW Theory
 
-- Improve *recommendations / suggestions*:
+2. Improve *recommendations / suggestions*:
   - at various times, we want to suggest to the user what activities are available waiting for them, which activities will bring them the most benefits / rewards.
-  - FLOW theory
+  - Follow FLOW theory (!)
+  - suggestion (from Kasper): use one of the tiles on HOME page to introduce user to recommendations: user's "window" to her recommendations
 
-- Improve *HELP*
+3. Improve *HELP*
   - At present: help information is scattered in many places:
-    - in-app
-    - drupal: University web pages
-    - google: Slide stacks, intro videos
-    - vimeo: intro videos
+    - in-app pages
+    - Drupal: University web pages -- very cumbersome to maintain and to access.
+    - GOOGLE Docs: Slide stacks for teachers and students 
+    - introductory short videos
+      - vimeo: intro videos
   - Ideas:
-    - (?) icons *everywhere*
+    - information (?) icons placed *everywhere*
     - ...
 
-- Adding new gamification features: examples of desired features — new types of exercises:
+4. *CITIZEN SCIENCE*: (!) enable "citizens" = language teachers to configure certain parts of the system - that relate to grammar and available types of exercises
+   - currently various resources live on GOOGLE sheets - provide links to resources
+   - when a resource is modified, a developer (not citizen) must import the changes, and deploy them into the system.
+   - develop workflow where the citizen can:
+     - make edits directly to GOOGLE sheets with grammar rules and patterns (need to give them permission to edit)
+     - provide some fail safety (?) or backups -- in case citizen accidentally messes up the resource
+     - give a button to citizen: "DEPLOY for test"
+     - give an interface to citizen to *test* the new rules with snippets of text -- to check if they work
+     - give a button to citizen: "Revert changes" (undo / no good)  or "Deploy to PRODUCTION" if all is good. 
+
+5. Adding *new gamification features*: examples of desired features — new types of exercises:
   - *scrambled words* in a sentence — user should unscramble them / reorder the words so the sentence makes sense.
   - *Finnish pronunciation* — the system has a model that evaluates the quality of pronunciation, the system should give the user feedback about the quality.
 
