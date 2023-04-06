@@ -48,7 +48,7 @@ TAKEAWAYS:
 - BONUS for upload own story and finish it: 20 XP
 - batch of 20 normal flashcards: 3 XP
 - batch of 5 BLUE flashcards ALL CORRECTLY DONE: 10 XP
-- if even 1 mistake - 3 XP
+  - if even 1 mistake - 3 XP
 - complete crossword: 10 XP
 - BONUS for complete competition: 3x # of snippets XP if won, 1 XP if lost
 - complete 1 hour of practice in one day/session: 10 XP (?)
