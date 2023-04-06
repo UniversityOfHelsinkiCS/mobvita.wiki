@@ -13,46 +13,53 @@ TAKEAWAYS:
 - *XP and LEVELS* - _FAMILIAR concepts:_ all gamers know, many young people know
   - (few know ELO.)
 
-- XP = *REWARDS FOR ACTIVITY AND ACHIEVING TASKS*
+*** XP = *REWARDS FOR ACTIVITY AND ACHIEVING TASKS*
   - we want to *reward ACITIVITY*
   - for us: activity is primary, achieving is secondary
+  - growing indefinitely
+  - never decreases
+  - works to support LEVELS (underneath)
 
-How to give XP:
-- some minimal amount of XP for ROUTINE activity — 1 or 2 points
-- more XP for achieving something special: completing an important task / achieving
+*** LEVELS: you pass to the next level:
+  - find potential partners in the game
+  - find worthy opponents
+  - by accumulating some amount of XP, but not only
+  - (? maybe not quite milestones - maybe FINITE milestones can be based on ABILITY?)
+  - a concrete way for user to know how to get to next level
+  - never decreases
 
-How XP is used:
-- find potential partners in the game
-- find worthy opponents
-- XP can be used to exchange / buy things in the game:
-  - new powers / "skills"
-  - exchange XP for "goods", XP amount drops
-    - in Duolingo: use XP to protect your daily streak
-    - Note: in Duolingo they have XP *AND* GEMS *AND* LINGOTS -- all different counts, but same/similar purpose (!?)
+*** CURRENCY:
+  - map LEVELS → currency: ???
+  - each time level up get X amount of CURRENCY
+  - increases with a bigger LEVEL
+  - up and down
+    - to be USED 
+      - streaks
+      - (more purchases — can wait for a bit later)
 
-LEVELS: you pass to the next level:
-- when achieving some task
-- e.g., by accumulating some amount of XP, but not only
-- Difference with XP: 
-  - LEVEL: once achieved, is kept forever.  XP can drop / be exchanged for something
+* XP, LEVEL, Currency
+- map XP → LEVEL
+- level 1 -> level 2, 50xp, 75xp, … 500 — SPECIFY a formula
 
-__________________________
-** IN REVITA: proposal
-
-- !!! we already record a lot of activity ⇒ attach XP points to activities
-
-HOW TO GRANT XP:
+* HOW MUCH XP TO GRANT:
 - finish story: N XP — for N snippets (?)
-- finish any 10 snippets: 3 XP
-- maintain daily streak: 5 XP
-- upload own story and finish it: 10 XP
-- batch of normal flashcards: 3 XP
-- batch of BLUE flashcards *ALL CORRECTLY DONE*: 5 XP, (if mistake - 1 XP)
-- complete crossword: 8 XP
-- complete competition: 10 XP if won, 5 XP if lost
-- complete 1 hour of practice *in one day/session*: 10 XP (?)
-
-HOW TO USE XP: (for future)
+- BONUS for complete 10 snippets: 2 XP
+- BONUS for maintaining daily streak: 1-10 - 10 XP, 10-20 12 XP, …
+- BONUS for upload own story and finish it: 20 XP
+- batch of 20 normal flashcards: 3 XP
+- batch of 5 BLUE flashcards ALL CORRECTLY DONE: 10 XP
+- if even 1 mistake - 3 XP
+- complete crossword: 10 XP
+- BONUS for complete competition: 3x # of snippets XP if won, 1 XP if lost
+- complete 1 hour of practice in one day/session: 10 XP (?)
+- HOW TO USE XP: (for future)
 - extend streak by 1 day: 50 XP
 - buy free hints for exercises ??
-- ...
+
+
+
+
+
+
+
+
