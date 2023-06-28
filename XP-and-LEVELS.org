@@ -42,7 +42,7 @@ TAKEAWAYS:
 - level 1 -> level 2, 50xp, 75xp, … 500 — SPECIFY a formula
 
 * HOW MUCH XP TO GRANT:
-- finish story: N XP — for N snippets ( **IMPLEMENTED** )
+- finish story: N XP — for N snippets ( *IMPLEMENTED* )
 - BONUS for complete 10 snippets: 2 XP
 - BONUS for maintaining daily streak: 1-10 - 10 XP, 10-20 12 XP, …
 - BONUS for upload own story and finish it: 20 XP
@@ -51,7 +51,7 @@ TAKEAWAYS:
   - if even 1 mistake - 3 XP
 - complete crossword: 10 XP
 - BONUS for complete competition: 3x # of snippets XP if won, 1 XP if lost
-- complete **AT LEAST** 1 hour of practice in one day/session: 10 XP  ( *IMPLEMENTED** )
+- complete *AT LEAST* 1 hour of practice in one day/session: 10 XP  ( *IMPLEMENTED* )
 
 * HOW TO USE XP: (for future)
 - extend streak by 1 day: 1 in currency?
